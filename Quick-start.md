@@ -63,15 +63,16 @@ dependencies {
                 int selectedValueRed = data.getIntExtra(VegaStarColorPickerResultConst.RED, -1);
                 int selectedValueGreen = data.getIntExtra(VegaStarColorPickerResultConst.GREEN, -1);
                 int selectedValueBlue = data.getIntExtra(VegaStarColorPickerResultConst.BLUE, -1);
-                selectedColor = data.getStringExtra(VegaStarColorPickerResultConst.HEX_HTML);
-                info.setText("Success select color.\n" +
+                String selectedColorHtml = data.getStringExtra(VegaStarColorPickerResultConst.HEX_HTML);//#FFFFFFFF
+                String selectedColorCode = data.getStringExtra(VegaStarColorPickerResultConst.HEX_CODE);//0xFFFFFFFF
+                Log.i("Success select color", 
                         VegaStarColorPickerResultConst.ALPHA + ": " + String.valueOf(selectedValueAlpha) + "\n" +
                         VegaStarColorPickerResultConst.RED + ": " + String.valueOf(selectedValueRed) + "\n" +
                         VegaStarColorPickerResultConst.GREEN + ": " + String.valueOf(selectedValueGreen) + "\n" +
                         VegaStarColorPickerResultConst.BLUE + ": " + String.valueOf(selectedValueBlue) + "\n" +
-                        VegaStarColorPickerResultConst.HEX_HTML + ": " + String.valueOf(data.getStringExtra(VegaStarColorPickerResultConst.HEX_HTML)) + "\n" +
-                        VegaStarColorPickerResultConst.HEX_CODE + ": " + String.valueOf(data.getStringExtra(VegaStarColorPickerResultConst.HEX_CODE))
-                );                
+                        VegaStarColorPickerResultConst.HEX_HTML + ": " + String.valueOf(selectedColorHtml) + "\n" +
+                        VegaStarColorPickerResultConst.HEX_CODE + ": " + String.valueOf(selectedColorCode)
+                );               
             } 
         }
     }
