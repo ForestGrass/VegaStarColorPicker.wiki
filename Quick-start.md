@@ -15,6 +15,7 @@ dependencies {
 
 `
        //must by any number
+
        private static final int VEGA_STAR_COLOR_PICKER_RESULT = 1;
 
        Intent intent = new Intent(this, VegaStarColorPicker.class);
