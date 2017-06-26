@@ -71,13 +71,8 @@ dependencies {
                         VegaStarColorPickerResultConst.BLUE + ": " + String.valueOf(selectedValueBlue) + "\n" +
                         VegaStarColorPickerResultConst.HEX_HTML + ": " + String.valueOf(data.getStringExtra(VegaStarColorPickerResultConst.HEX_HTML)) + "\n" +
                         VegaStarColorPickerResultConst.HEX_CODE + ": " + String.valueOf(data.getStringExtra(VegaStarColorPickerResultConst.HEX_CODE))
-                );
-                ColorDrawable colorDrawable = new ColorDrawable(Color.argb(
-                        selectedValueAlpha, selectedValueRed, selectedValueGreen, selectedValueBlue));
-                ((ImageView) findViewById(R.id.resultPreviewColor)).setImageDrawable(colorDrawable);
-            } else {
-                info.setText("fail");
-            }
+                );                
+            } 
         }
     }
 
